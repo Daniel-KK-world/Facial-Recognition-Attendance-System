@@ -1,18 +1,17 @@
-# Python cache files
+# Python
 __pycache__/
 *.py[cod]
+
+# VS Code
+/.vscode/
+
+# Local databases
+attendance.db
+*.db
 
 # Virtual environments
 venv/
 .venv/
 
-# Local database
-attendance.db
-*.db
-
 # Environment variables
 .env
-
-# IDE files
-.vscode/
-.idea/
